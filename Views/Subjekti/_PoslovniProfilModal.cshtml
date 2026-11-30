@@ -47,7 +47,7 @@
 
                             <select asp-for="VrstaOsobeId" id="ppVrstaOsobeId" class="form-select">
                                 <option value="">-- Odaberite vrstu osobe --</option>
-                                <option value="@fizickaOsoba">FiziÄka osoba</option>
+                                <option value="@fizickaOsoba">Fizička osoba</option>
                                 <option value="@pravnaOsoba">Pravna osoba</option>
                             </select>
 
@@ -60,7 +60,7 @@
                             <select asp-for="VrstaSubjektaId" id="ppVrstaSubjektaId" class="form-select">
                                 <option value="">-- Odaberite vrstu subjekta --</option>
                                 <option value="@obrt" data-vrsta-osobe="@fizickaOsoba">Obrt</option>
-                                <option value="@trgovackoDrustvo" data-vrsta-osobe="@pravnaOsoba">TrgovaÄko druÅ¡tvo</option>
+                                <option value="@trgovackoDrustvo" data-vrsta-osobe="@pravnaOsoba">Trgovačko društvo</option>
                             </select>
 
                             <span asp-validation-for="VrstaSubjektaId" class="text-danger"></span>

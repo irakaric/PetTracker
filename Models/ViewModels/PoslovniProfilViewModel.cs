@@ -68,7 +68,7 @@ namespace ZavrsniRad.Models.ViewModels
                 VrstaSubjektaId != (int)VrstaSubjekta.Obrt)
             {
                 yield return new ValidationResult(
-                    "Za fiziÄku osobu vrsta subjekta mora biti Obrt.",
+                    "Za fizičku osobu vrsta subjekta mora biti Obrt.",
                     new[] { nameof(VrstaSubjektaId) });
             }
 
@@ -76,7 +76,7 @@ namespace ZavrsniRad.Models.ViewModels
                 VrstaSubjektaId != (int)VrstaSubjekta.TrgovackoDrustvo)
             {
                 yield return new ValidationResult(
-                    "Za pravnu osobu vrsta subjekta mora biti TrgovaÄko druÅ¡tvo.",
+                    "Za pravnu osobu vrsta subjekta mora biti Trgovačko društvo.",
                     new[] { nameof(VrstaSubjektaId) });
             }
 
@@ -100,7 +100,7 @@ namespace ZavrsniRad.Models.ViewModels
                 PravniOblikId != (int)PravniOblik.DrustvoSOgranicenomOdgovornoscu)
             {
                 yield return new ValidationResult(
-                    "Za trgovaÄko druÅ¡tvo pravni oblik mora biti d.o.o.",
+                    "Za trgovačko društvo pravni oblik mora biti d.o.o.",
                     new[] { nameof(PravniOblikId) });
             }
         }
