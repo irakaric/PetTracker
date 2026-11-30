@@ -33,21 +33,21 @@ namespace ZavrsniRad.Models.ViewModels
         public string? Telefon { get; set; }
 
         [Required(ErrorMessage = "OIB je obavezno polje")]
-        [StringLength(11, MinimumLength = 11, ErrorMessage = "OIB mora sadrÅ¾avati 11 znamenki")]
+        [StringLength(11, MinimumLength = 11, ErrorMessage = "OIB mora sadržavati 11 znamenki")]
         public string OIB { get; set; } = string.Empty;
 
-        [Display(Name = "MatiÄni broj")]
-        [Required(ErrorMessage = "MatiÄni broj je obavezno polje")]
-        [StringLength(8, ErrorMessage = "MatiÄni broj ne smije biti duÅ¾i od 8 znakova")]
+        [Display(Name = "Matični broj")]
+        [Required(ErrorMessage = "Matični broj je obavezno polje")]
+        [StringLength(8, ErrorMessage = "Matični broj ne smije biti duÅ¾i od 8 znakova")]
         public string MB { get; set; } = string.Empty;
 
-        [Display(Name = "MatiÄni broj obrta")]
-        [Required(ErrorMessage = "MatiÄni broj obrta je obavezno polje")]
-        [StringLength(8, ErrorMessage = "MatiÄni broj obrta ne smije biti duÅ¾i od 8 znakova")]
+        [Display(Name = "Matični broj obrta")]
+        [Required(ErrorMessage = "Matični broj obrta je obavezno polje")]
+        [StringLength(8, ErrorMessage = "Matični broj obrta ne smije biti duÅ¾i od 8 znakova")]
         public string MBO { get; set; } = string.Empty;
 
-        [Display(Name = "MatiÄni broj subjekta")]
-        [StringLength(9, ErrorMessage = "MatiÄni broj subjekta ne smije biti duÅ¾i od 9 znakova")]
+        [Display(Name = "Matični broj subjekta")]
+        [StringLength(9, ErrorMessage = "Matični broj subjekta ne smije biti duÅ¾i od 9 znakova")]
         public string? MBS { get; set; }
 
         [Display(Name = "Datum osnivanja")]
@@ -84,7 +84,7 @@ namespace ZavrsniRad.Models.ViewModels
                 string.IsNullOrWhiteSpace(MBS))
             {
                 yield return new ValidationResult(
-                    "MatiÄni broj subjekta je obavezno polje",
+                    "Matični broj subjekta je obavezno polje",
                     new[] { nameof(MBS) });
             }
 

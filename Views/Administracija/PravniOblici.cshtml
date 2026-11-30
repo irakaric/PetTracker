@@ -11,7 +11,7 @@
             <h2 class="mb-1">Pravni oblici</h2>
 
             <p class="text-secondary mb-0">
-                Administracija Å¡ifrarnika pravnih oblika.
+                Administracija šifrarnika pravnih oblika.
             </p>
         </div>
     </div>
@@ -84,7 +84,7 @@
                                                         data-bs-target="#deletePravniOblikModal"
                                                         data-id="@item.Id"
                                                         data-naziv="@item.Naziv">
-                                                    ObriÅ¡i
+                                                    Obriši
                                                 </button>
                                             </td>
                                         </tr>
@@ -102,7 +102,7 @@
                             </h5>
 
                             <p class="text-secondary mb-3">
-                                TrenutaÄno nema unesenih podataka o pravnim oblicima.
+                                Trenutačno nema unesenih podataka o pravnim oblicima.
                             </p>
 
                             <button type="button"
@@ -140,7 +140,6 @@
         document.addEventListener('DOMContentLoaded', function () {
             document.querySelectorAll('tr.row-edit').forEach(function (red) {
                 red.addEventListener('dblclick', function () {
-                    // Ponovno se koristi gumb "Uredi" kako bi se modal popunio istim podacima
                     red.querySelector('button[data-bs-target="#pravniOblikModal"]')?.click();
                 });
             });

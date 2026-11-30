@@ -1,7 +1,7 @@
 ﻿@model ZavrsniRad.Models.Zivotinje
 
 @{
-    ViewData["Title"] = "UreÄ‘ivanje ljubimca";
+    ViewData["Title"] = "Uređivanje ljubimca";
 
     var prehrana = ViewBag.Prehrana as List<ZavrsniRad.Models.Prehrana>
         ?? new List<ZavrsniRad.Models.Prehrana>();
@@ -18,7 +18,7 @@
 
     <div class="row align-items-center mb-4">
         <div class="col">
-            <h2 class="mb-1">UreÄ‘ivanje ljubimca</h2>
+            <h2 class="mb-1">Uređivanje ljubimca</h2>
 
             <p class="text-secondary mb-0">
                 @Model.Naziv
@@ -61,7 +61,7 @@
 
                     <div class="col-md-6">
                         <label for="vrstaZivotinjaId" class="form-label">
-                            Vrsta Å¾ivotinje
+                            Vrsta životinje
                         </label>
 
                         <select id="vrstaZivotinjaId"
@@ -195,8 +195,8 @@
                                         <th>Naziv</th>
                                         <th>Vrsta hrane</th>
                                         <th>Naziv hrane</th>
-                                        <th>ProizvoÄ‘aÄ</th>
-                                        <th>KoliÄina</th>
+                                        <th>Proizvođać</th>
+                                        <th>Količina</th>
                                         <th>Broj obroka</th>
 
                                         <th class="text-center">
@@ -256,7 +256,7 @@
                                                         data-bs-target="#deletePrehranaModal"
                                                         data-id="@stavka.Id"
                                                         data-naziv="@stavka.Naziv">
-                                                    ObriÅ¡i
+                                                    Obriši
                                                 </button>
                                             </td>
                                         </tr>
@@ -353,7 +353,7 @@
                                                         data-bs-target="#deleteZdravstveniModal"
                                                         data-id="@zapis.Id"
                                                         data-naziv="@zapis.Datum.ToString("dd.MM.yyyy.") - @zapis.ZdravstveniZapisiVrste?.Naziv">
-                                                    ObriÅ¡i
+                                                    Obriši
                                                 </button>
                                             </td>
                                         </tr>

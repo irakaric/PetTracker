@@ -356,7 +356,7 @@ public class SubjektiController : Controller
             && rasporedi.Any(sr => sr.KorisniciAplikacijeId == prijavljeniKorisnikId))
         {
             TempData["GreskaBrisanjaSubjekta"] =
-                "Nije moguÄ‡e obrisati subjekt administratora sustava koji je trenutno prijavljen.";
+                "Nije moguće obrisati subjekt administratora sustava koji je trenutno prijavljen.";
 
             return RedirectToAction(nameof(Index));
         }

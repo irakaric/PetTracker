@@ -41,9 +41,9 @@ namespace ZavrsniRad.Models
         {
             return vrsta switch
             {
-                VrstaIdentifikacijskeOznake.Mikrocip => "Broj mikroÄipa",
+                VrstaIdentifikacijskeOznake.Mikrocip => "Broj mikročipa",
                 VrstaIdentifikacijskeOznake.Prsten => "Broj prstena",
-                VrstaIdentifikacijskeOznake.Tetovaza => "Broj tetovaÅ¾e",
+                VrstaIdentifikacijskeOznake.Tetovaza => "Broj tetovaže",
                 VrstaIdentifikacijskeOznake.Putovnica => "Broj putovnice",
                 _ => "Oznaka"
             };
@@ -53,11 +53,11 @@ namespace ZavrsniRad.Models
         {
             return vrsta switch
             {
-                VrstaIdentifikacijskeOznake.Mikrocip => "Veterinar koji je Äipirao",
-                VrstaIdentifikacijskeOznake.Prsten => "UzgajivaÄ koji je oznaÄio",
+                VrstaIdentifikacijskeOznake.Mikrocip => "Veterinar koji je čipirao",
+                VrstaIdentifikacijskeOznake.Prsten => "UzgajivaÄ koji je oznaćio",
                 VrstaIdentifikacijskeOznake.Tetovaza => "Osoba koja je tetovirala",
                 VrstaIdentifikacijskeOznake.Putovnica => "Izdavatelj putovnice",
-                _ => "OznaÄavatelj"
+                _ => "Označavatelj"
             };
         }
 
@@ -65,9 +65,9 @@ namespace ZavrsniRad.Models
         {
             return vrsta switch
             {
-                VrstaIdentifikacijskeOznake.Mikrocip => "MikroÄip",
+                VrstaIdentifikacijskeOznake.Mikrocip => "Mikročip",
                 VrstaIdentifikacijskeOznake.Prsten => "Prsten",
-                VrstaIdentifikacijskeOznake.Tetovaza => "TetovaÅ¾a",
+                VrstaIdentifikacijskeOznake.Tetovaza => "Tetovaža",
                 VrstaIdentifikacijskeOznake.Putovnica => "Putovnica",
                 _ => "Oznaka"
             };
